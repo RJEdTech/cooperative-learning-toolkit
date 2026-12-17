@@ -113,6 +113,7 @@ The **Getting Started** tab covers the Content + Structure = Activity formula, t
 | `index.html` | The Cooperative Learning Library — the front door |
 | `designer.html` | The Activity Designer — structure + subject + topic → an evidence-based activity |
 | `questions.html` | The Question Designer — learning target → a Bloom's/DOK question ladder |
+| `architect.html` | Activity Architect — a copy-paste AI prompt that plans an activity or question ladder for a teacher's lesson (replaced the retired ChatGPT GPT, Dec 2026) |
 | `methods.html` | Retired; redirects to the Library (kept so old links don't break) |
 | `favicon.svg` | App icon |
 
